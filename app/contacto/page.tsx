@@ -3,6 +3,7 @@ import { LegalPage } from '@/components/legal-page';
 import { LEGAL } from '@/lib/legal';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/contacto' },
   title: 'Contacto — Mall for Latam',
   description: 'Escríbenos si tienes preguntas sobre tu pedido o sobre Mall for Latam.',
 };

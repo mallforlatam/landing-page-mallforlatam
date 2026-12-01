@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/app-movil' },
   title: 'App Móvil — Mall for Latam',
   description: 'La app móvil de Mall for Latam está en nuestra hoja de ruta.',
 };

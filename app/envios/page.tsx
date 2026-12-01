@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/envios' },
   title: 'Información de Envíos — Mall for Latam',
   description: 'Cómo funciona el envío consolidado de Mall for Latam desde Miami hasta tu ciudad en Perú.',
 };

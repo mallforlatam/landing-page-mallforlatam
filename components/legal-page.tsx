@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
+import { SiteFooter } from '@/components/site-footer';
 
 export function LegalPage({
   title,
@@ -45,11 +46,7 @@ export function LegalPage({
         </div>
       </main>
 
-      <footer className="border-t bg-gray-50 py-8">
-        <div className="container mx-auto px-4 text-center text-sm text-gray-500">
-          © {new Date().getFullYear()} Mall for Latam. Todos los derechos reservados.
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

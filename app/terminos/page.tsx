@@ -3,6 +3,7 @@ import { LegalPage } from '@/components/legal-page';
 import { LEGAL } from '@/lib/legal';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/terminos' },
   title: 'Términos y Condiciones — Mall for Latam',
   description: 'Condiciones de uso del servicio de compra internacional de Mall for Latam.',
 };

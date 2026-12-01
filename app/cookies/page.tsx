@@ -3,6 +3,7 @@ import { LegalPage } from '@/components/legal-page';
 import { LEGAL } from '@/lib/legal';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/cookies' },
   title: 'Política de Cookies — Mall for Latam',
   description: 'Qué cookies y almacenamiento local usa Mall for Latam y cómo gestionarlas.',
 };

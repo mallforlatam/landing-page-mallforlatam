@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/carreras' },
   title: 'Carreras — Mall for Latam',
   description: 'Oportunidades de trabajo en Mall for Latam.',
 };

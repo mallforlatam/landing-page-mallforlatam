@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/extension' },
   title: 'Extensión de Chrome — Mall for Latam',
   description: 'Agrega productos de tus tiendas internacionales favoritas a tu carrito Mall for Latam con un clic.',
 };

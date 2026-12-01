@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/precios' },
   title: 'Precios — Mall for Latam',
   description: 'Cómo se calcula el costo de tu pedido en Mall for Latam: producto, comisión de servicio y envío.',
 };

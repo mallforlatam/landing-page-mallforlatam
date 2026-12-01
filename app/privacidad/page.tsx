@@ -3,6 +3,7 @@ import { LegalPage } from '@/components/legal-page';
 import { LEGAL } from '@/lib/legal';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/privacidad' },
   title: 'Política de Privacidad — Mall for Latam',
   description: 'Cómo Mall for Latam recopila, usa y protege tus datos personales.',
 };

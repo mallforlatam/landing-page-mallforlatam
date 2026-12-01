@@ -1,4 +1,5 @@
 import './globals.css';
+import { SITE_URL } from '@/lib/site';
 import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import { Toaster } from 'sonner';
@@ -15,13 +16,16 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://mallforlatam.com'),
+  metadataBase: new URL(SITE_URL),
+  // Canónico sin www. Cada página define el suyo; este es el de la home.
+  alternates: { canonical: '/' },
   title,
   description,
   openGraph: {
     title,
     description,
     siteName: 'Mall for Latam',
+    url: '/',
     locale: 'es_PE',
     type: 'website',
   },

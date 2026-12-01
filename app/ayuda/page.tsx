@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/ayuda' },
   title: 'Centro de Ayuda — Mall for Latam',
   description: 'Preguntas frecuentes sobre cómo comprar, pagar y recibir tus pedidos con Mall for Latam.',
 };

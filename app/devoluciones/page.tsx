@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/devoluciones' },
   title: 'Devoluciones — Mall for Latam',
   description: 'Política de cancelaciones y devoluciones de Mall for Latam.',
 };

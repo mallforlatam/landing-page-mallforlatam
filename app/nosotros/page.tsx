@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/nosotros' },
   title: 'Acerca de Nosotros — Mall for Latam',
   description: 'La misión de Mall for Latam: compra globalmente, paga localmente.',
 };

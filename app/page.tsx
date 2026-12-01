@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { LanguageSelector } from '@/components/language-selector';
+import { SiteFooter } from '@/components/site-footer';
 import { useLocale } from '@/hooks/use-locale';
 import { getTranslations, type Translations } from '@/lib/i18n';
 import { toast } from 'sonner';
@@ -360,112 +361,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gray-900 text-white py-12">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-4 gap-8">
-            <div>
-              <Image
-                src="/logo-horizontal.png"
-                alt="Mall for Latam"
-                width={448}
-                height={148}
-                className="h-8 w-auto mb-4"
-              />
-              <p className="text-gray-400">
-                {t.footer.description}
-              </p>
-            </div>
-            
-            <div>
-              <h3 className="font-semibold mb-4">{t.footer.product.title}</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>
-                  <Link href="/#como-funciona" className="hover:text-white">
-                    {t.footer.product.howItWorks}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/precios" className="hover:text-white">
-                    {t.footer.product.pricing}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/extension" className="hover:text-white">
-                    {t.footer.product.chromeExtension}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/app-movil" className="hover:text-white">
-                    {t.footer.product.mobileApp}
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-semibold mb-4">{t.footer.support.title}</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>
-                  <Link href="/ayuda" className="hover:text-white">
-                    {t.footer.support.helpCenter}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contacto" className="hover:text-white">
-                    {t.footer.support.contact}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/envios" className="hover:text-white">
-                    {t.footer.support.shipping}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/devoluciones" className="hover:text-white">
-                    {t.footer.support.returns}
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-semibold mb-4">{t.footer.company.title}</h3>
-              <ul className="space-y-2 text-gray-400">
-                <li>
-                  <Link href="/nosotros" className="hover:text-white">
-                    {t.footer.company.about}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/carreras" className="hover:text-white">
-                    {t.footer.company.careers}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/privacidad" className="hover:text-white">
-                    {t.footer.company.privacy}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/terminos" className="hover:text-white">
-                    {t.footer.company.terms}
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/cookies" className="hover:text-white">
-                    {t.footer.company.cookies}
-                  </Link>
-                </li>
-              </ul>
-            </div>
-          </div>
-          
-          <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; {new Date().getFullYear()} {t.footer.copyright}</p>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter t={t} />
     </div>
   );
 }
