@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
     <LegalPage title="Política de Privacidad" updatedAt="8 de noviembre de 2026">
       <p>
         En Mall for Latam (&ldquo;M4L&rdquo;, &ldquo;nosotros&rdquo;) te ayudamos a comprar en tiendas
-        internacionales (como Amazon, eBay, Walmart, Shein, Tommy Hilfiger,
+        internacionales (como Amazon, eBay, Walmart, Tommy Hilfiger,
         Jomashop, Macy&apos;s y Sephora) y a recibir tus productos en Latinoamérica, pagando en tu
         moneda local. Esta política explica qué datos recopilamos, para qué los
         usamos y qué derechos tienes sobre ellos.
@@ -155,7 +155,6 @@ export default function PrivacyPolicyPage() {
         <li>ebay.com (eBay)</li>
         <li>amazon.com (Amazon)</li>
         <li>walmart.com (Walmart)</li>
-        <li>shein.com (Shein)</li>
         <li>tommy.com (Tommy Hilfiger)</li>
         <li>jomashop.com (Jomashop)</li>
         <li>macys.com (Macy&apos;s)</li>
