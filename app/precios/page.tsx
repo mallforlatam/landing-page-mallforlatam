@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function PricingPage() {
   return (
-    <LegalPage title="Precios" updatedAt="8 de noviembre de 2026">
+    <LegalPage title="Precios" updatedAt="1 de diciembre de 2026">
       <p>
         En Mall for Latam no cobramos membresía ni cuotas mensuales. Pagas
         solo cuando compras, y vemos el costo total antes de confirmar tu
