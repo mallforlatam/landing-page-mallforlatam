@@ -20,7 +20,6 @@ export default function ExtensionPage() {
         <li>Amazon</li>
         <li>eBay</li>
         <li>Walmart</li>
-        <li>Shein</li>
         <li>Tommy Hilfiger</li>
         <li>Jomashop</li>
         <li>Macy&apos;s</li>

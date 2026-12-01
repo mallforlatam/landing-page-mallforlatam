@@ -35,7 +35,6 @@ const STORES = [
   { name: 'Amazon', url: 'https://www.amazon.com', src: '/stores/amazon.png', width: 286, height: 44 },
   { name: 'eBay', url: 'https://www.ebay.com', src: '/stores/ebay.png', width: 239, height: 44 },
   { name: 'Walmart', url: 'https://www.walmart.com', src: '/stores/walmart.png', width: 401, height: 40 },
-  { name: 'Shein', url: 'https://us.shein.com', src: '/stores/shein.png', width: 460, height: 37 },
   { name: 'Tommy Hilfiger', url: 'https://usa.tommy.com', src: '/stores/tommy-hilfiger.png', width: 1707, height: 19 },
   { name: 'Jomashop', url: 'https://www.jomashop.com', src: '/stores/jomashop.png', width: 792, height: 28 },
   { name: "Macy's", url: 'https://www.macys.com', src: '/stores/macys.png', width: 336, height: 43 },

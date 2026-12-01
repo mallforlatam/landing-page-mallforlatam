@@ -21,7 +21,7 @@ Landing page del MVP de Mall for Latam. Sitio público en Next.js que presenta l
 **Contenido honesto**
 - Reemplazadas las cifras inventadas (50+ tiendas, 15 países, 99.9% uptime, "4.9/5 de 2,000+ reseñas") por cifras reales (+10 tiendas, +50 pedidos entregados).
 - Reemplazados los 3 testimonios ficticios por testimonios reales de clientes (Alejandra, César, Gloria), traducidos a los 3 idiomas.
-- Corregida la mención de tiendas no soportadas (AliExpress, Zara) por las tiendas reales integradas (Amazon, eBay, Walmart, Shein, Tommy Hilfiger, Jomashop).
+- Corregida la mención de tiendas no soportadas (AliExpress, Zara) por las tiendas reales integradas (Amazon, eBay, Walmart, Tommy Hilfiger, Jomashop).
 
 **Páginas nuevas (antes texto muerto en el footer)**
 - Legales: Política de Privacidad, Términos y Condiciones, Política de Cookies.

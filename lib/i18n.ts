@@ -145,7 +145,7 @@ export const translations: Record<Locale, Translations> = {
       subtitle: 'Explora productos en tiendas internacionales compatibles desde sus páginas originales con la extensión M4L. Revisa tu pedido y accede a medios de pago adaptados a Perú.',
       paymentsLabel: 'Paga en soles con',
       cards: 'Tarjetas',
-      compatibleStores: 'Compatible con Amazon, eBay, Walmart, Shein, Tommy Hilfiger, Jomashop, Macy\'s y Sephora',
+      compatibleStores: 'Compatible con Amazon, eBay, Walmart, Tommy Hilfiger, Jomashop, Macy\'s y Sephora',
       storesCarouselLabel: 'Tiendas originales',
     },
     features: {
@@ -253,7 +253,7 @@ export const translations: Record<Locale, Translations> = {
       subtitle: 'Explore products in compatible international stores, right from their original pages, with the M4L extension. Review your order and use payment methods adapted to Peru.',
       paymentsLabel: 'Pay in soles with',
       cards: 'Cards',
-      compatibleStores: 'Works with Amazon, eBay, Walmart, Shein, Tommy Hilfiger, Jomashop, Macy\'s and Sephora',
+      compatibleStores: 'Works with Amazon, eBay, Walmart, Tommy Hilfiger, Jomashop, Macy\'s and Sephora',
       storesCarouselLabel: 'Original stores',
     },
     features: {
@@ -361,7 +361,7 @@ export const translations: Record<Locale, Translations> = {
       subtitle: 'Explore produtos em lojas internacionais compatíveis, direto das páginas originais, com a extensão M4L. Revise seu pedido e use meios de pagamento adaptados ao Peru.',
       paymentsLabel: 'Pague em soles com',
       cards: 'Cartões',
-      compatibleStores: 'Compatível com Amazon, eBay, Walmart, Shein, Tommy Hilfiger, Jomashop, Macy\'s e Sephora',
+      compatibleStores: 'Compatível com Amazon, eBay, Walmart, Tommy Hilfiger, Jomashop, Macy\'s e Sephora',
       storesCarouselLabel: 'Lojas originais',
     },
     features: {

@@ -18,7 +18,7 @@ export default function HelpCenterPage() {
       <h2>¿Cómo compro con Mall for Latam?</h2>
       <p>
         Instala nuestra extensión de Chrome, agrega productos desde Amazon,
-        eBay, Walmart, Shein, Tommy Hilfiger, Jomashop, Macy&apos;s o Sephora, y luego ve al{' '}
+        eBay, Walmart, Tommy Hilfiger, Jomashop, Macy&apos;s o Sephora, y luego ve al{' '}
         <a href="https://app.mallforlatam.com">dashboard</a> para confirmar
         tu dirección y tu pago.
       </p>
@@ -47,7 +47,7 @@ export default function HelpCenterPage() {
       <h2>¿Qué pasa si el precio aparece en otra moneda?</h2>
       <p>
         Nuestra extensión detecta cuando una tienda muestra el precio en una
-        moneda distinta al dólar (por ejemplo, soles en Shein) y lo convierte
+        moneda distinta al dólar (por ejemplo, soles) y lo convierte
         automáticamente, mostrándote ambos montos para que siempre sepas qué
         estás pagando.
       </p>
