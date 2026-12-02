@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPage title="Política de Privacidad" updatedAt="1 de diciembre de 2026">
+    <LegalPage title="Política de Privacidad" updatedAt="FECHA_PUBLICACION">
       <p>
         En Mall for Latam (&ldquo;M4L&rdquo;, &ldquo;nosotros&rdquo;) te ayudamos a comprar en tiendas
         internacionales (como Amazon, eBay, Walmart, Tommy Hilfiger,
@@ -65,7 +65,7 @@ export default function PrivacyPolicyPage() {
       <h2>2. Para qué usamos tus datos</h2>
       <ul>
         <li>Procesar y dar seguimiento a tus pedidos, de la compra a la entrega.</li>
-        <li>Calcular costos de productos, comisión de servicio y envío.</li>
+        <li>Calcular el costo de tu pedido: productos, costos en EE. UU., tarifa de gestión, envío a Perú e impuestos y gestión aduanera.</li>
         <li>Contactarte sobre el estado de tu pedido, pagos o entregas.</li>
         <li>Responder tus consultas de soporte.</li>
         <li>Enviarte novedades si te uniste a nuestra lista de espera (puedes darte de baja cuando quieras).</li>

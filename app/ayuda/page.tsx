@@ -24,11 +24,13 @@ export default function HelpCenterPage() {
         tu dirección y tu pago.
       </p>
 
-      <h2>¿Hay un límite de compra?</h2>
+      <h2>¿Hay un monto máximo por pedido?</h2>
       <p>
-        Sí, mientras estamos en esta primera etapa, el subtotal de productos
-        de un mismo pedido no puede superar los $200 USD. Puedes dividir
-        compras más grandes en varios pedidos.
+        Puedes pagar en línea pedidos de hasta $2,000 USD en productos. Si el
+        valor de los productos supera los $200 USD, el resumen incluye un
+        importe estimado de impuestos y gestión aduanera antes de pagar. Para
+        pedidos de más de $2,000 USD, escríbenos y lo evaluamos de forma
+        individual.
       </p>
 
       <h2>¿Cómo pago?</h2>

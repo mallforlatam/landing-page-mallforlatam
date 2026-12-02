@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function ReturnsPage() {
   return (
-    <LegalPage title="Devoluciones" updatedAt="8 de noviembre de 2026">
+    <LegalPage title="Devoluciones" updatedAt="FECHA_PUBLICACION">
       <p>
         Mall for Latam actúa como intermediario de compra: compramos tu
         producto en la tienda de origen y lo enviamos hasta tu ciudad. Por
@@ -46,11 +46,13 @@ export default function ReturnsPage() {
         reclamo con la tienda de origen o el transportista correspondiente.
       </p>
 
-      <h2>Comisión de servicio, servicios internacionales y envío</h2>
+      <h2>Tarifa de gestión, envío y provisiones</h2>
       <p>
-        La comisión de servicio, los servicios internacionales y los costos de envío ya ejecutados
-        (producto comprado, consolidado o despachado) no son reembolsables,
-        salvo que el problema se deba a un error de nuestra parte.
+        La tarifa de gestión M4L y los costos de envío ya ejecutados (producto
+        comprado, consolidado o despachado) no son reembolsables, salvo que el
+        problema se deba a un error de nuestra parte. Las provisiones (costos
+        en EE. UU. e impuestos y gestión aduanera) se concilian con el gasto
+        real de cada pedido.
       </p>
     </LegalPage>
   );

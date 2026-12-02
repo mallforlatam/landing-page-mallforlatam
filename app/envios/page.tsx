@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function ShippingInfoPage() {
   return (
-    <LegalPage title="Información de Envíos" updatedAt="1 de diciembre de 2026">
+    <LegalPage title="Información de Envíos" updatedAt="FECHA_PUBLICACION">
       <p>
         Mall for Latam consolida tus compras de distintas tiendas
         internacionales en nuestro almacén de Miami y las envía en un solo
@@ -44,14 +44,17 @@ export default function ShippingInfoPage() {
       <h2>Costos de envío</h2>
       <ul>
         <li>
-          <strong>Envío nacional:</strong> tarifa plana de $10 USD
-          (aprox. S/ 35) a cualquier departamento del Perú.
+          <strong>Envío a Perú:</strong> $35 USD por pedido ($25 de
+          transporte internacional Miami → Perú y $10 de entrega a domicilio
+          en cualquier departamento), para paquetes de hasta 1 kg, ya incluido
+          en el total que ves antes de pagar. Si tu paquete supera ese peso, lo
+          revisamos antes de comprar y te contactamos si hubiera un costo
+          adicional.
         </li>
         <li>
-          <strong>Servicios internacionales (Miami → Perú):</strong> $15 USD
-          por pedido para paquetes de hasta 3.5 kg, ya incluidos en el total
-          que ves antes de pagar. Si tu paquete supera ese peso, te
-          informamos el costo adicional antes de comprar.
+          <strong>Envío dentro de EE. UU.:</strong> el envío de la tienda a
+          nuestro almacén de Miami se incluye como provisión en &ldquo;Costos
+          en EE. UU.&rdquo;, según la tarifa de cada tienda.
         </li>
       </ul>
 

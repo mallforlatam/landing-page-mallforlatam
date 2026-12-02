@@ -4,12 +4,12 @@ import { LegalPage } from '@/components/legal-page';
 export const metadata: Metadata = {
   alternates: { canonical: '/precios' },
   title: 'Precios — Mall for Latam',
-  description: 'Cómo se calcula el costo de tu pedido en Mall for Latam: producto, comisión de servicio y envío.',
+  description: 'Cómo se calcula el costo de tu pedido en Mall for Latam: productos, costos en EE. UU., tarifa de gestión, envío a Perú e impuestos y gestión aduanera.',
 };
 
 export default function PricingPage() {
   return (
-    <LegalPage title="Precios" updatedAt="1 de diciembre de 2026">
+    <LegalPage title="Precios" updatedAt="FECHA_PUBLICACION">
       <p>
         En Mall for Latam no cobramos membresía ni cuotas mensuales. Pagas
         solo cuando compras, y vemos el costo total antes de confirmar tu
@@ -17,40 +17,60 @@ export default function PricingPage() {
       </p>
 
       <h2>¿De qué se compone el costo de tu pedido?</h2>
+      <p>Antes de pagar te mostramos el total desglosado en cinco conceptos:</p>
       <ul>
         <li>
-          <strong>Precio del producto:</strong> el precio que la tienda de
+          <strong>Productos de EE. UU.:</strong> el precio que la tienda de
           origen (Amazon, eBay, Walmart, Tommy Hilfiger, Jomashop, Macy&apos;s
-          o Sephora)
-          muestra en el momento de agregarlo a tu carrito.
+          o Sephora) muestra al agregarlo a tu carrito, con los descuentos
+          aplicados.
         </li>
         <li>
-          <strong>Comisión de servicio (15%):</strong> cubre la compra en tu
-          nombre, la recepción y consolidación en nuestro almacén de Miami,
-          y la coordinación de todo el proceso.
+          <strong>Costos en EE. UU.:</strong> el impuesto de venta estimado en
+          Estados Unidos y una provisión para el envío de la tienda a nuestro
+          almacén de Miami, según la tarifa de cada tienda (si tu compra en esa
+          tienda alcanza su monto de envío gratis, no se suma). Los gastos
+          reales se concilian al ejecutar el pedido.
         </li>
         <li>
-          <strong>Servicios internacionales ($15 USD por pedido):</strong>{' '}
-          incluye la gestión y el procesamiento de tu pedido y el envío
-          internacional de Miami a Perú para paquetes de hasta 3.5 kg. Es un
-          monto fijo, sin importar cuántos productos incluya. Si tu pedido
-          supera los 3.5 kg, coordinamos contigo el costo adicional antes de
-          confirmar la compra.
+          <strong>Tarifa de gestión M4L:</strong> el 15% del valor de los
+          productos, más el IGV que corresponde a esa tarifa. Cubre la compra
+          en tu nombre, la recepción y consolidación en Miami y la
+          coordinación de todo el proceso. No se calcula sobre impuestos,
+          envíos ni provisiones.
         </li>
         <li>
-          <strong>Envío nacional (tarifa plana $10 USD, aprox. S/ 35):</strong>{' '}
-          cubre el envío desde que el paquete llega a Perú hasta la puerta de
-          tu casa, sin importar el departamento.
+          <strong>Envío a Perú ($35 USD por pedido):</strong> $25 de
+          transporte internacional Miami → Perú y $10 de entrega a domicilio
+          en cualquier departamento, para paquetes de hasta 1 kg. Si tu pedido
+          supera ese peso, lo revisamos antes de comprar y te contactamos si
+          hubiera un costo adicional.
+        </li>
+        <li>
+          <strong>Impuestos y gestión aduanera:</strong> si el valor de los
+          productos de tu pedido supera los $200 USD, incluimos un importe
+          estimado para los tributos y la gestión de aduanas. Es una
+          provisión: el monto definitivo depende de la clasificación, la base
+          de cálculo y la liquidación aplicables, y la diferencia se concilia.
         </li>
       </ul>
 
-      <h2>Límite por pedido</h2>
+      <h2>Montos por pedido</h2>
       <p>
-        Mientras estamos en esta primera etapa, el subtotal de productos de
-        un mismo pedido no puede superar los <strong>$200 USD</strong>. Si
-        quieres comprar productos por un monto mayor, puedes dividirlos en
-        más de un pedido.
+        Se evalúa el valor total de los productos de cada pedido, que viaja
+        como un solo envío:
       </p>
+      <ul>
+        <li><strong>Hasta $200 USD:</strong> el concepto de impuestos y gestión aduanera es $0.</li>
+        <li>
+          <strong>Más de $200 y hasta $2,000 USD:</strong> el resumen incluye
+          el importe estimado de impuestos y gestión aduanera antes de pagar.
+        </li>
+        <li>
+          <strong>Más de $2,000 USD:</strong> el pedido no se puede pagar en
+          línea; escríbenos y lo evaluamos de forma individual.
+        </li>
+      </ul>
 
       <h2>¿En qué moneda pago?</h2>
       <p>

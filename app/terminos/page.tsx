@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Términos y Condiciones" updatedAt="8 de noviembre de 2026">
+    <LegalPage title="Términos y Condiciones" updatedAt="FECHA_PUBLICACION">
       <p>
         Estos Términos y Condiciones regulan el uso de Mall for Latam (&ldquo;M4L&rdquo;),
         la extensión de Chrome y el dashboard en{' '}
@@ -39,22 +39,56 @@ export default function TermsPage() {
       <ul>
         <li>Agregas productos a tu carrito desde la extensión de Chrome, en las tiendas compatibles.</li>
         <li>Completas tu dirección de envío y confirmas el pago en el dashboard.</li>
-        <li>El subtotal de productos de un mismo pedido no puede superar los $200 USD — es un límite operativo mientras estamos en etapa inicial.</li>
+        <li>Si el valor de los productos de un pedido supera los $2,000 USD, no se puede pagar en línea: lo evaluamos de forma individual (ver sección 3).</li>
         <li>Al confirmar tu compra se te asigna un código de pedido único (formato M4L-00001-2026), que identifica tu pedido en todo el proceso: úsalo para consultar su estado y al enviar tu comprobante de pago.</li>
         <li>Verificamos tu pago.</li>
         <li>Compramos los productos, los consolidamos en Miami y los enviamos a tu ciudad; puedes seguir el estado de tu envío desde el dashboard.</li>
       </ul>
 
-      <h2>3. Precios y comisiones</h2>
+      <h2>3. Precios, tarifa de gestión y provisiones</h2>
       <p>
-        El costo total de tu pedido incluye: el precio de los productos, una
-        comisión de servicio del 15% sobre ese subtotal, un cargo fijo de
-        servicios internacionales de $15 USD por pedido (gestión del pedido y
-        envío internacional Miami → Perú para paquetes de hasta 3.5 kg) y una
-        tarifa plana de envío nacional (actualmente $10 USD, aprox. S/ 35)
-        dentro de Perú. Para pedidos que superen los 3.5 kg,
-        coordinamos contigo el costo adicional antes de confirmar la compra.
-        Te mostramos el total estimado en soles antes de confirmar el pago.
+        Antes de confirmar el pago te mostramos el total a pagar en dólares y
+        en soles, desglosado en cinco conceptos:
+      </p>
+      <ul>
+        <li>
+          <strong>Productos de EE. UU.:</strong> el precio de los productos en
+          la tienda de origen, con los descuentos aplicables.
+        </li>
+        <li>
+          <strong>Costos en EE. UU.:</strong> el impuesto de venta estimado en
+          Estados Unidos y una provisión para el envío dentro de Estados
+          Unidos, según la tarifa vigente de cada tienda, una vez por tienda.
+        </li>
+        <li>
+          <strong>Tarifa de gestión M4L:</strong> nuestra remuneración por
+          organizar y gestionar tu compra internacional. Equivale al 15% del
+          subtotal de productos, más el IGV (18%) que corresponde a esa
+          tarifa. Por ejemplo, con productos por $250 USD la tarifa es $37.50
+          más $6.75 de IGV, en total $44.25. La tarifa no se calcula sobre
+          impuestos, fletes ni provisiones.
+        </li>
+        <li>
+          <strong>Envío a Perú:</strong> $25 USD de transporte internacional
+          Miami → Perú más $10 USD de entrega a domicilio, por pedido, para
+          paquetes de hasta 1 kg. Los pedidos de mayor peso se revisan antes
+          de ejecutar la compra.
+        </li>
+        <li>
+          <strong>Impuestos y gestión aduanera:</strong> se evalúa sobre el
+          valor total de los productos del pedido. Hasta $200 USD es $0. Entre
+          $200 y $2,000 USD se incluye un importe estimado para tributos,
+          gestión y contingencias de importación. Sobre $2,000 USD el pedido
+          requiere una evaluación individual y no se puede pagar en línea.
+        </li>
+      </ul>
+      <p>
+        Los costos en EE. UU. y el importe de impuestos y gestión aduanera son
+        provisiones: se administran por cuenta del cliente para pagar a
+        terceros (tienda, transportista y aduanas), no constituyen ingreso de
+        Mall for Latam, y la diferencia con el gasto real se registra como
+        saldo a conciliar del pedido. El total y el tipo de cambio quedan
+        fijados al confirmar el pedido y no se recalculan.
       </p>
 
       <h2>4. Pagos</h2>
