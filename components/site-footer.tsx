@@ -27,6 +27,13 @@ export function SiteFooter({ t }: { t?: Translations }) {
             <p className="text-gray-400">
               {tr.footer.description}
             </p>
+            <Link
+              href="/libro-de-reclamaciones"
+              className="mt-6 inline-flex rounded transition-opacity hover:opacity-85"
+              aria-label="Libro de Reclamaciones"
+            >
+              <Image src="/libro-reclamaciones.svg" alt="Libro de Reclamaciones" width={128} height={80} />
+            </Link>
           </div>
           
           <div>

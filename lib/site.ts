@@ -2,7 +2,7 @@
 // sitemap y robots.txt.
 export const SITE_URL = 'https://mallforlatam.com';
 
-// Rutas públicas del sitio (las 13 páginas), para el sitemap.
+// Rutas públicas del sitio (las 14 páginas), para el sitemap.
 export const SITE_ROUTES = [
   '',
   '/app-movil',
@@ -13,6 +13,7 @@ export const SITE_ROUTES = [
   '/devoluciones',
   '/envios',
   '/extension',
+  '/libro-de-reclamaciones',
   '/nosotros',
   '/precios',
   '/privacidad',
