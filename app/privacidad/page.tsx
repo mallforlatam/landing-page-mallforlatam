@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPage title="Política de Privacidad" updatedAt="1 de diciembre de 2026">
+    <LegalPage title="Política de Privacidad" updatedAt="2 de diciembre de 2026">
       <p>
         En Mall for Latam (&ldquo;M4L&rdquo;, &ldquo;nosotros&rdquo;) te ayudamos a comprar en tiendas
         internacionales (como Amazon, eBay, Walmart, Tommy Hilfiger,
@@ -39,6 +39,15 @@ export default function PrivacyPolicyPage() {
           envío de Miami a tu ciudad.
         </li>
         <li>
+          <strong>Documento de identidad:</strong> tipo y número de tu DNI,
+          carné de extranjería o RUC, y el nombre o razón social asociado.
+          Lo pedimos en cada compra para emitir tu boleta de venta y
+          coordinar la entrega y los trámites de importación. Validamos el
+          documento con fuentes oficiales (RENIEC y SUNAT) a través de un
+          proveedor de consulta, y en la plataforma te mostramos el nombre de
+          forma parcial.
+        </li>
+        <li>
           <strong>Datos de los productos que agregas:</strong> cuando usas
           nuestra extensión de Chrome, guardamos el título, precio, imagen y
           enlace de los productos que agregas a tu carrito, para poder
@@ -65,6 +74,7 @@ export default function PrivacyPolicyPage() {
       <h2>2. Para qué usamos tus datos</h2>
       <ul>
         <li>Procesar y dar seguimiento a tus pedidos, de la compra a la entrega.</li>
+        <li>Validar tu documento de identidad y emitir tu boleta de venta a nombre de su titular.</li>
         <li>Calcular el costo de tu pedido: productos, costos en EE. UU., tarifa de gestión, envío a Perú e impuestos y gestión aduanera.</li>
         <li>Contactarte sobre el estado de tu pedido, pagos o entregas.</li>
         <li>Responder tus consultas de soporte.</li>
@@ -75,7 +85,9 @@ export default function PrivacyPolicyPage() {
       <h2>3. Con quién compartimos tus datos</h2>
       <p>
         Compartimos la información mínima necesaria con: transportistas
-        internacionales (ej. FedEx, UPS, DHL) para el tramo Miami–tu ciudad, y
+        internacionales (ej. FedEx, UPS, DHL) para el tramo Miami–tu ciudad;
+        un proveedor de validación de documentos, al que solo enviamos el
+        tipo y número de tu documento para confirmarlo con RENIEC o SUNAT; y
         proveedores de infraestructura (hosting, base de datos, envío de
         correos transaccionales) que procesan datos en nuestro nombre bajo
         acuerdos de confidencialidad. No vendemos tus datos personales a
@@ -105,6 +117,11 @@ export default function PrivacyPolicyPage() {
         Conservamos los datos de tu cuenta y pedidos mientras mantengas una
         cuenta activa con nosotros, y por el tiempo adicional necesario para
         cumplir obligaciones legales, contables o de resolución de disputas.
+      </p>
+      <p>
+        El documento de identidad y el nombre validado se conservan junto
+        con tus pedidos durante el plazo que exigen las normas tributarias
+        para las boletas de venta.
       </p>
       <p>
         Los comprobantes de pago se guardan en un almacenamiento privado al
@@ -185,6 +202,7 @@ export default function PrivacyPolicyPage() {
         <li>No vendemos tus datos personales a terceros.</li>
         <li>No los transferimos salvo lo estrictamente necesario para prestar el servicio (ver sección 3).</li>
         <li>No los usamos para publicidad, evaluación crediticia ni para ofrecer préstamos.</li>
+        <li>La validación de documentos no es un servicio de consulta: limitamos el número de validaciones por cuenta y conexión, y solo guardamos el documento que registras para tu compra.</li>
       </ul>
 
       <h2 id="transferencia-internacional">13. Transferencia internacional de datos</h2>
