@@ -27,10 +27,10 @@ export default function PricingPage() {
         </li>
         <li>
           <strong>Costos en EE. UU.:</strong> el impuesto de venta estimado en
-          Estados Unidos y una provisión para el envío de la tienda a nuestro
-          almacén de Miami, según la tarifa de cada tienda (si tu compra en esa
-          tienda alcanza su monto de envío gratis, no se suma). Los gastos
-          reales se concilian al ejecutar el pedido.
+          Estados Unidos y una provisión fija para el envío de la tienda a
+          nuestro almacén de Miami, según la tarifa de cada tienda. Se suma una
+          vez por tienda en cada pedido, aunque la tienda anuncie envío gratis.
+          Los gastos reales se concilian al ejecutar el pedido.
         </li>
         <li>
           <strong>Tarifa de gestión M4L:</strong> el 15% del
