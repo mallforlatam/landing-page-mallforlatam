@@ -66,9 +66,12 @@ export default function PrivacyPolicyPage() {
       </ul>
       <p>
         <strong>No almacenamos datos de tarjetas ni cuentas bancarias.</strong>{' '}
-        Si pagas con Yape o Plin, nuestro equipo revisa tu comprobante contra
-        la cuenta de M4L antes de procesar el pedido. M4L nunca ve ni guarda
-        el número completo de tu tarjeta ni tus claves bancarias.
+        Los pagos con tarjeta los procesa Izipay: ingresas tu tarjeta en su
+        formulario seguro y a nosotros solo nos llega el resultado del pago
+        (aprobado o rechazado) y el monto. Si pagas con Yape o Plin, nuestro equipo revisa tu
+        comprobante contra la cuenta de M4L antes de procesar el pedido. M4L
+        nunca ve ni guarda el número completo de tu tarjeta ni tus claves
+        bancarias.
       </p>
 
       <h2>2. Para qué usamos tus datos</h2>
@@ -86,6 +89,9 @@ export default function PrivacyPolicyPage() {
       <p>
         Compartimos la información mínima necesaria con: transportistas
         internacionales (ej. FedEx, UPS, DHL) para el tramo Miami–tu ciudad;
+        Izipay, la pasarela que procesa los pagos con tarjeta, a la que
+        enviamos el monto, el código de pedido y tu correo electrónico para
+        registrar el pago y enviarte su constancia;
         un proveedor de validación de documentos, al que solo enviamos el
         tipo y número de tu documento para confirmarlo con RENIEC o SUNAT; y
         proveedores de infraestructura (hosting, base de datos, envío de

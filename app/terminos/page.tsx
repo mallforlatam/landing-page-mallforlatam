@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Términos y Condiciones" updatedAt="1 de diciembre de 2026">
+    <LegalPage title="Términos y Condiciones" updatedAt="2 de diciembre de 2026">
       <p>
         Estos Términos y Condiciones regulan el uso de Mall for Latam (&ldquo;M4L&rdquo;),
         la extensión de Chrome y el dashboard en{' '}
@@ -95,12 +95,25 @@ export default function TermsPage() {
       </p>
 
       <h2>4. Pagos</h2>
-      <p>
-        Aceptamos Yape, Plin y tarjetas de crédito o débito. Nuestro equipo
-        verifica cada pago en un plazo máximo de 48 horas hábiles; en cuanto
-        lo confirmamos, tu pedido pasa a &ldquo;pago verificado&rdquo;. Para
-        cualquier consulta sobre tu pago, indica tu código de pedido.
-      </p>
+      <p>Aceptamos Yape, Plin y tarjetas de crédito o débito, siempre en soles.</p>
+      <ul>
+        <li>
+          <strong>Tarjeta:</strong> el pago se procesa a través de Izipay,
+          pasarela de pagos que opera en el Perú, con autenticación segura.
+          Ingresas los datos de tu tarjeta
+          directamente en el formulario seguro de Izipay; Mall for Latam no ve
+          ni guarda el número completo de tu tarjeta. En cuanto Izipay
+          confirma el pago, tu pedido pasa a &ldquo;pago verificado&rdquo; de
+          forma automática.
+        </li>
+        <li>
+          <strong>Yape y Plin:</strong> envías el comprobante desde tu pedido
+          y nuestro equipo lo verifica en un plazo máximo de 48 horas hábiles;
+          en cuanto lo confirmamos, tu pedido pasa a &ldquo;pago
+          verificado&rdquo;.
+        </li>
+      </ul>
+      <p>Para cualquier consulta sobre tu pago, indica tu código de pedido.</p>
 
       <h2>5. Envío y entrega</h2>
       <p>
