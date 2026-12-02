@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function PricingPage() {
   return (
-    <LegalPage title="Precios" updatedAt="FECHA_PUBLICACION">
+    <LegalPage title="Precios" updatedAt="1 de diciembre de 2026">
       <p>
         En Mall for Latam no cobramos membresía ni cuotas mensuales. Pagas
         solo cuando compras, y vemos el costo total antes de confirmar tu
@@ -33,7 +33,7 @@ export default function PricingPage() {
           reales se concilian al ejecutar el pedido.
         </li>
         <li>
-          <strong>Tarifa de gestión M4L (IGV incluido):</strong> el 15% del
+          <strong>Tarifa de gestión M4L:</strong> el 15% del
           valor de los productos, más el IGV (18%) sobre esa tarifa. Cubre la compra
           en tu nombre, la recepción y consolidación en Miami y la
           coordinación de todo el proceso. No se calcula sobre impuestos,

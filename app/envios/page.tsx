@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function ShippingInfoPage() {
   return (
-    <LegalPage title="Información de Envíos" updatedAt="FECHA_PUBLICACION">
+    <LegalPage title="Información de Envíos" updatedAt="1 de diciembre de 2026">
       <p>
         Mall for Latam consolida tus compras de distintas tiendas
         internacionales en nuestro almacén de Miami y las envía en un solo

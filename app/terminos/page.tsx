@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalPage title="Términos y Condiciones" updatedAt="FECHA_PUBLICACION">
+    <LegalPage title="Términos y Condiciones" updatedAt="1 de diciembre de 2026">
       <p>
         Estos Términos y Condiciones regulan el uso de Mall for Latam (&ldquo;M4L&rdquo;),
         la extensión de Chrome y el dashboard en{' '}
@@ -61,7 +61,7 @@ export default function TermsPage() {
           Unidos, según la tarifa vigente de cada tienda, una vez por tienda.
         </li>
         <li>
-          <strong>Tarifa de gestión M4L (IGV incluido):</strong> nuestra remuneración por
+          <strong>Tarifa de gestión M4L:</strong> nuestra remuneración por
           organizar y gestionar tu compra internacional. Equivale al 15% del
           subtotal de productos, más el IGV (18%) que corresponde a esa
           tarifa. Por ejemplo, con productos por $250 USD la tarifa es $37.50

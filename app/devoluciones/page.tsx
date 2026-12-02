@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function ReturnsPage() {
   return (
-    <LegalPage title="Devoluciones" updatedAt="FECHA_PUBLICACION">
+    <LegalPage title="Devoluciones" updatedAt="1 de diciembre de 2026">
       <p>
         Mall for Latam actúa como intermediario de compra: compramos tu
         producto en la tienda de origen y lo enviamos hasta tu ciudad. Por

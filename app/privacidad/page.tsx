@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPage title="Política de Privacidad" updatedAt="FECHA_PUBLICACION">
+    <LegalPage title="Política de Privacidad" updatedAt="1 de diciembre de 2026">
       <p>
         En Mall for Latam (&ldquo;M4L&rdquo;, &ldquo;nosotros&rdquo;) te ayudamos a comprar en tiendas
         internacionales (como Amazon, eBay, Walmart, Tommy Hilfiger,
