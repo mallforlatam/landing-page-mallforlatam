@@ -33,8 +33,8 @@ export default function PricingPage() {
           reales se concilian al ejecutar el pedido.
         </li>
         <li>
-          <strong>Tarifa de gestión M4L:</strong> el 15% del valor de los
-          productos, más el IGV que corresponde a esa tarifa. Cubre la compra
+          <strong>Tarifa de gestión M4L (IGV incluido):</strong> el 15% del
+          valor de los productos, más el IGV (18%) sobre esa tarifa. Cubre la compra
           en tu nombre, la recepción y consolidación en Miami y la
           coordinación de todo el proceso. No se calcula sobre impuestos,
           envíos ni provisiones.

@@ -61,7 +61,7 @@ export default function TermsPage() {
           Unidos, según la tarifa vigente de cada tienda, una vez por tienda.
         </li>
         <li>
-          <strong>Tarifa de gestión M4L:</strong> nuestra remuneración por
+          <strong>Tarifa de gestión M4L (IGV incluido):</strong> nuestra remuneración por
           organizar y gestionar tu compra internacional. Equivale al 15% del
           subtotal de productos, más el IGV (18%) que corresponde a esa
           tarifa. Por ejemplo, con productos por $250 USD la tarifa es $37.50
@@ -86,9 +86,12 @@ export default function TermsPage() {
         Los costos en EE. UU. y el importe de impuestos y gestión aduanera son
         provisiones: se administran por cuenta del cliente para pagar a
         terceros (tienda, transportista y aduanas), no constituyen ingreso de
-        Mall for Latam, y la diferencia con el gasto real se registra como
-        saldo a conciliar del pedido. El total y el tipo de cambio quedan
-        fijados al confirmar el pedido y no se recalculan.
+        Mall for Latam. Al ejecutar la compra se concilian con el gasto real
+        y, si este resulta menor, restituimos el saldo que corresponda, por el
+        mismo medio de pago cuando sea posible. Si un costo real supera lo
+        autorizado, no hacemos cargos adicionales sin informarte y obtener tu
+        nueva aceptación. El total y el tipo de cambio quedan fijados al
+        confirmar el pedido y no se recalculan.
       </p>
 
       <h2>4. Pagos</h2>
