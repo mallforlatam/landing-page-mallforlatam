@@ -98,6 +98,15 @@ export interface Translations {
     subtitle: string;
     downloadExtension: string;
     downloadExtensionToast: string;
+    // Aviso en celulares y tablets: la extensión solo funciona en laptop o PC.
+    mobileNotice: {
+      title: string;
+      body: string;
+      share: string;
+      shareText: string;
+      copied: string;
+      createAccount: string;
+    };
   };
   
   // Footer
@@ -210,6 +219,14 @@ export const translations: Record<Locale, Translations> = {
       subtitle: 'Únete a los latinoamericanos que ya están comprando de manera más inteligente con Mall for Latam.',
       downloadExtension: 'Descargar Extensión de Chrome',
       downloadExtensionToast: 'La extensión estará disponible muy pronto en Chrome Web Store.',
+      mobileNotice: {
+        title: 'Antes de empezar tu compra',
+        body: 'Para usar la extensión de Chrome de M4L necesitas una laptop o PC. Desde tu celular puedes crear tu cuenta, pagar y seguir tus pedidos.',
+        share: 'Enviarme el enlace',
+        shareText: 'Instala la extensión de Mall for Latam en Chrome desde tu laptop o PC:',
+        copied: 'Enlace copiado. Ábrelo en Chrome desde tu laptop o PC.',
+        createAccount: 'Crear mi cuenta',
+      },
     },
     footer: {
       description: 'Democratizando el acceso a productos globales para Latinoamérica.',
@@ -318,6 +335,14 @@ export const translations: Record<Locale, Translations> = {
       subtitle: 'Join the Latin Americans who are already shopping smarter with Mall for Latam.',
       downloadExtension: 'Download Chrome Extension',
       downloadExtensionToast: 'The extension will be available very soon on the Chrome Web Store.',
+      mobileNotice: {
+        title: 'Before you start shopping',
+        body: 'To use the M4L Chrome extension you need a laptop or PC. From your phone you can create your account, pay and track your orders.',
+        share: 'Send me the link',
+        shareText: 'Install the Mall for Latam extension in Chrome from your laptop or PC:',
+        copied: 'Link copied. Open it in Chrome on your laptop or PC.',
+        createAccount: 'Create my account',
+      },
     },
     footer: {
       description: 'Democratizing access to global products for Latin America.',
@@ -426,6 +451,14 @@ export const translations: Record<Locale, Translations> = {
       subtitle: 'Junte-se aos latino-americanos que já estão comprando de forma mais inteligente com Mall for Latam.',
       downloadExtension: 'Baixar Extensão do Chrome',
       downloadExtensionToast: 'A extensão estará disponível muito em breve na Chrome Web Store.',
+      mobileNotice: {
+        title: 'Antes de começar sua compra',
+        body: 'Para usar a extensão do Chrome da M4L você precisa de um laptop ou PC. Pelo celular você pode criar sua conta, pagar e acompanhar seus pedidos.',
+        share: 'Enviar o link para mim',
+        shareText: 'Instale a extensão da Mall for Latam no Chrome pelo seu laptop ou PC:',
+        copied: 'Link copiado. Abra no Chrome do seu laptop ou PC.',
+        createAccount: 'Criar minha conta',
+      },
     },
     footer: {
       description: 'Democratizando o acesso a produtos globais para a América Latina.',

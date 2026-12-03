@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { LegalPage } from '@/components/legal-page';
+import { ExtensionMobileNoticeAuto } from '@/components/extension-mobile-notice-auto';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/extension' },
@@ -38,8 +39,10 @@ export default function ExtensionPage() {
       </ul>
 
       <h2>Disponibilidad</h2>
+      <ExtensionMobileNoticeAuto storeUrl="https://chromewebstore.google.com/detail/mall-for-latam/bjikknniacbklmndgaiepoipcahffjal" />
       <p>
-        La extensión es gratuita y está disponible en la{' '}
+        La extensión funciona en Google Chrome desde una laptop o PC (no en
+        celulares ni tablets). Es gratuita y está disponible en la{' '}
         <a
           href="https://chromewebstore.google.com/detail/mall-for-latam/bjikknniacbklmndgaiepoipcahffjal"
           target="_blank"

@@ -7,6 +7,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { LanguageSelector } from '@/components/language-selector';
 import { SiteFooter } from '@/components/site-footer';
 import { useLocale } from '@/hooks/use-locale';
+import { useIsMobileDevice } from '@/hooks/use-is-mobile-device';
+import { MobileExtensionNotice } from '@/components/mobile-extension-notice';
 import { getTranslations, type Translations } from '@/lib/i18n';
 import { toast } from 'sonner';
 import {
@@ -104,6 +106,11 @@ const BUTTON_BASE =
   'h-auto max-w-full rounded-full font-semibold gap-2 px-6 py-2.5 text-sm sm:px-7 sm:py-3 sm:text-base transition-opacity';
 
 function DownloadExtensionButton({ t, onGradient = false }: { t: Translations; onGradient?: boolean }) {
+  const isMobile = useIsMobileDevice();
+  // En celulares y tablets Chrome no instala extensiones: aviso + compartir enlace.
+  if (isMobile && CHROME_WEB_STORE_URL) {
+    return <MobileExtensionNotice t={t} storeUrl={CHROME_WEB_STORE_URL} onGradient={onGradient} />;
+  }
   const BUTTON_CLASSES = `${BUTTON_BASE} ${onGradient ? 'bg-slate-900 text-white hover:bg-slate-800' : BRAND_GRADIENT_BUTTON}`;
   const content = (
     <>
